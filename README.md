@@ -89,3 +89,7 @@ The notebook and the scripts share the same prediction cache (`results/preds/`).
 Telemetry and expert labels come from NASA JPL's [telemanom](https://github.com/khundman/telemanom) release, via a [Kaggle mirror](https://www.kaggle.com/datasets/patrickfleith/nasa-anomaly-detection-dataset-smap-msl) because the original S3 link is no longer available. Only the raw data is used: JPL's pretrained models and saved predictions in the archive are deliberately not extracted.
 
 Hundman, K., Constantinou, V., Laporte, C., Colwell, I., & Soderstrom, T. (2018). *Detecting Spacecraft Anomalies Using LSTMs and Nonparametric Dynamic Thresholding.* KDD '18.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The dataset is not covered by this license; it remains subject to its original terms from NASA JPL.
