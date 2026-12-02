@@ -1,0 +1,7 @@
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+scikit-learn>=1.4
+torch>=2.3   # CPU build is enough: pip install torch --index-url https://download.pytorch.org/whl/cpu
+pytest>=8
+ipykernel>=6   # to run spacecraft_anomaly_detection.ipynb (VS Code / Jupyter)
